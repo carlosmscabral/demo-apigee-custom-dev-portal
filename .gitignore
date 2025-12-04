@@ -1,0 +1,7 @@
+.DS_Store
+.venv
+adk-llms-full.txt
+*.pyc
+__pycache__
+.env
+.env.sh
