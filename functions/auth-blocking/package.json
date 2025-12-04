@@ -1,0 +1,14 @@
+{
+  "name": "auth-blocking-function",
+  "version": "1.0.0",
+  "description": "Firebase Auth Blocking Function for User Approval",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "firebase-functions": "^4.5.0",
+    "@google-cloud/pubsub": "^4.0.0"
+  }
+}
